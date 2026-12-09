@@ -1,0 +1,3 @@
+db.url=jdbc:oracle:thin:@localhost:1522:xe
+db.user=C##DBSOFT
+db.password=

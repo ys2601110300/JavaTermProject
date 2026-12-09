@@ -1,0 +1,9 @@
+out/
+build/
+*.class
+db.properties
+.idea/workspace.xml
+.idea/shelf/
+*.log
+
+JavaTermProject.jar
